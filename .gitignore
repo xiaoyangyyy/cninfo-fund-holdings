@@ -1,0 +1,6 @@
+done.txt
+failed.txt
+status.txt
+_sample.pdf
+*.tmp
+__pycache__/
